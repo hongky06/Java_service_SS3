@@ -1,0 +1,519 @@
+{
+  "info": {
+    "_postman_id": "75b60189-8c35-40d2-8e53-461dafca1243",
+    "name": "Library_Mock_Server",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "35764043"
+  },
+  "item": [
+    {
+      "name": "Success - Get All Books",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": ""
+        },
+        "url": {
+          "raw": "{{url}}/books",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "books"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "books",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": ""
+            },
+            "url": {
+              "raw": "https://c09be72e-0439-47bf-abb3-54903535c405.mock.pstmn.io/books",
+              "protocol": "https",
+              "host": [
+                "c09be72e-0439-47bf-abb3-54903535c405",
+                "mock",
+                "pstmn",
+                "io"
+              ],
+              "path": [
+                "books"
+              ]
+            }
+          },
+          "status": "Not Found",
+          "code": 404,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json",
+              "description": "",
+              "type": "text"
+            }
+          ],
+          "cookie": [
+            {
+              "expires": "Invalid Date",
+              "domain": "",
+              "path": ""
+            }
+          ],
+          "body": "{\n    \"id\": 101,\n    \"title\": \"Lap trinh Python tu co ban den nang cao\",\n    \"author\": \"Nguyen Van A\",\n    \"year\": 2026,\n    \"available\": true\n}"
+        }
+      ]
+    },
+    {
+      "name": "Success - Create Book",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"Cau truc du lieu va giai thuat\",\r\n  \"author\": \"Le Chieu Minh\",\r\n  \"year\": 2025,\r\n  \"available\": true\r\n}"
+        },
+        "url": {
+          "raw": "https://c09be72e-0439-47bf-abb3-54903535c405.mock.pstmn.io/books",
+          "protocol": "https",
+          "host": [
+            "c09be72e-0439-47bf-abb3-54903535c405",
+            "mock",
+            "pstmn",
+            "io"
+          ],
+          "path": [
+            "books"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Error - Missing Title",
+          "originalRequest": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"title\": \"\",\r\n  \"author\": \"Le Chieu Minh\",\r\n  \"year\": 2025,\r\n  \"available\": true\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://c09be72e-0439-47bf-abb3-54903535c405.mock.pstmn.io/books",
+              "protocol": "https",
+              "host": [
+                "c09be72e-0439-47bf-abb3-54903535c405",
+                "mock",
+                "pstmn",
+                "io"
+              ],
+              "path": [
+                "books"
+              ]
+            }
+          },
+          "status": "Bad Request",
+          "code": 400,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json",
+              "description": "",
+              "type": "text"
+            }
+          ],
+          "cookie": [
+            {
+              "expires": "Invalid Date",
+              "domain": "",
+              "path": ""
+            }
+          ],
+          "body": "{\n    \"timestamp\": \"2026-05-18T09:05:00.000+00:00\",\n    \"status\": 400,\n    \"error\": \"Bad Request\",\n    \"message\": \"Truong 'title' la bat buoc va khong duoc de trong\",\n    \"path\": \"/books\"\n}"
+        },
+        {
+          "name": "Success - Create Book",
+          "originalRequest": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"title\": \"Cau truc du lieu va giai thuat\",\r\n  \"author\": \"Le Chieu Minh\",\r\n  \"year\": 2025,\r\n  \"available\": true\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://c09be72e-0439-47bf-abb3-54903535c405.mock.pstmn.io/books",
+              "protocol": "https",
+              "host": [
+                "c09be72e-0439-47bf-abb3-54903535c405",
+                "mock",
+                "pstmn",
+                "io"
+              ],
+              "path": [
+                "books"
+              ]
+            }
+          },
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json",
+              "description": "",
+              "type": "text"
+            }
+          ],
+          "cookie": [
+            {
+              "expires": "Invalid Date",
+              "domain": "",
+              "path": ""
+            }
+          ],
+          "body": "{\n    \"id\": 3,\n    \"title\": \"Cau truc du lieu va giai thuat\",\n    \"author\": \"Le Chieu Minh\",\n    \"year\": 2025,\n    \"available\": true\n}"
+        }
+      ]
+    },
+    {
+      "name": "Success - Get Book Detail",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://c09be72e-0439-47bf-abb3-54903535c405.mock.pstmn.io/books/1",
+          "protocol": "https",
+          "host": [
+            "c09be72e-0439-47bf-abb3-54903535c405",
+            "mock",
+            "pstmn",
+            "io"
+          ],
+          "path": [
+            "books",
+            "1"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Success - Get Book Detail",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://c09be72e-0439-47bf-abb3-54903535c405.mock.pstmn.io/books/1",
+              "protocol": "https",
+              "host": [
+                "c09be72e-0439-47bf-abb3-54903535c405",
+                "mock",
+                "pstmn",
+                "io"
+              ],
+              "path": [
+                "books",
+                "1"
+              ]
+            }
+          },
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json",
+              "description": "",
+              "type": "text"
+            }
+          ],
+          "cookie": [
+            {
+              "expires": "Invalid Date",
+              "domain": "",
+              "path": ""
+            }
+          ],
+          "body": "{\n    \"id\": 1,\n    \"title\": \"Lap trinh Java co ban\",\n    \"author\": \"Nguyen Van A\",\n    \"year\": 2024,\n    \"available\": true\n}"
+        },
+        {
+          "name": "Error - Book Not Found",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://c09be72e-0439-47bf-abb3-54903535c405.mock.pstmn.io/books/999",
+              "protocol": "https",
+              "host": [
+                "c09be72e-0439-47bf-abb3-54903535c405",
+                "mock",
+                "pstmn",
+                "io"
+              ],
+              "path": [
+                "books",
+                "999"
+              ]
+            }
+          },
+          "status": "Not Found",
+          "code": 404,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json",
+              "description": "",
+              "type": "text"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"timestamp\": \"2026-05-18T09:00:00.000+00:00\",\n    \"status\": 404,\n    \"error\": \"Not Found\",\n    \"message\": \"Khong tim thay cuon sach nao voi ID = 999\",\n    \"path\": \"/books/999\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Success - Update Book",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "https://c09be72e-0439-47bf-abb3-54903535c405.mock.pstmn.io/books/1",
+          "protocol": "https",
+          "host": [
+            "c09be72e-0439-47bf-abb3-54903535c405",
+            "mock",
+            "pstmn",
+            "io"
+          ],
+          "path": [
+            "books",
+            "1"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "New Request",
+          "originalRequest": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"title\": \"Lap trinh Java co ban (Tai ban 2026)\",\r\n  \"author\": \"Nguyen Van A\",\r\n  \"year\": 2026,\r\n  \"available\": true\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://c09be72e-0439-47bf-abb3-54903535c405.mock.pstmn.io/books/1",
+              "protocol": "https",
+              "host": [
+                "c09be72e-0439-47bf-abb3-54903535c405",
+                "mock",
+                "pstmn",
+                "io"
+              ],
+              "path": [
+                "books",
+                "1"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json",
+              "description": "",
+              "type": "text"
+            }
+          ],
+          "cookie": [
+            {
+              "expires": "Invalid Date",
+              "domain": "",
+              "path": ""
+            }
+          ],
+          "body": "{\n    \"id\": 1,\n    \"title\": \"Lap trinh Java co ban (Tai ban 2026)\",\n    \"author\": \"Nguyen Van A\",\n    \"year\": 2026,\n    \"available\": true\n}"
+        }
+      ]
+    },
+    {
+      "name": "Success - Delete Book",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "https://c09be72e-0439-47bf-abb3-54903535c405.mock.pstmn.io/books/1",
+          "protocol": "https",
+          "host": [
+            "c09be72e-0439-47bf-abb3-54903535c405",
+            "mock",
+            "pstmn",
+            "io"
+          ],
+          "path": [
+            "books",
+            "1"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Success - Delete Book",
+          "originalRequest": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "https://c09be72e-0439-47bf-abb3-54903535c405.mock.pstmn.io/books/1",
+              "protocol": "https",
+              "host": [
+                "c09be72e-0439-47bf-abb3-54903535c405",
+                "mock",
+                "pstmn",
+                "io"
+              ],
+              "path": [
+                "books",
+                "1"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json",
+              "description": "",
+              "type": "text"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"Xoa sach co ID 1 thanh cong\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Success - Find By Author",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "https://c09be72e-0439-47bf-abb3-54903535c405.mock.pstmn.io/books?author=Nguyen+Van+A",
+          "protocol": "https",
+          "host": [
+            "c09be72e-0439-47bf-abb3-54903535c405",
+            "mock",
+            "pstmn",
+            "io"
+          ],
+          "path": [
+            "books"
+          ],
+          "query": [
+            {
+              "key": "author",
+              "value": "Nguyen+Van+A"
+            }
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Success - Find By Author",
+          "originalRequest": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "https://c09be72e-0439-47bf-abb3-54903535c405.mock.pstmn.io/books?author=Nguyen+Van+A",
+              "protocol": "https",
+              "host": [
+                "c09be72e-0439-47bf-abb3-54903535c405",
+                "mock",
+                "pstmn",
+                "io"
+              ],
+              "path": [
+                "books"
+              ],
+              "query": [
+                {
+                  "key": "author",
+                  "value": "Nguyen+Van+A"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json",
+              "description": "",
+              "type": "text"
+            }
+          ],
+          "cookie": [
+            {
+              "expires": "Invalid Date",
+              "domain": "",
+              "path": ""
+            }
+          ],
+          "body": "[\n    {\n        \"id\": 1,\n        \"title\": \"Lap trinh Java co ban\",\n        \"author\": \"Nguyen Van A\",\n        \"year\": 2024,\n        \"available\": true\n    }\n]"
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "url",
+      "value": "https://cc7eb4bc-2d38-436a-baac-86b51137a93d.mock.pstmn.io"
+    }
+  ]
+}
